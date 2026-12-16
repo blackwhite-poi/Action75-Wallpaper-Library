@@ -16,8 +16,8 @@
       "description": "引力透镜弯折星云、虚空或星空，按键点亮带星芒的恒星。黑洞可拖动、缩放，阴影覆盖的键位保持静默。",
       "preview": "previews/黑洞.jpg",
       "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E9%BB%91%E6%B4%9E.zip",
-      "size": 2786673,
-      "sha256": "31dbdc1208f954fdbe27c45d058402e5ac454f79ab2e97c1ab9473779c35d2e3"
+      "size": 2796814,
+      "sha256": "0e0631a79ffff91605a71ee1f3121d40bafca8181981d70aae7e34126bcb87a9"
     },
     {
       "id": "carrier",
@@ -43,8 +43,8 @@
       "description": "按键点亮细密的金色脉络，光沿纹路向外扩散，再渐渐暗下。",
       "preview": "previews/鎏金脉络.jpg",
       "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E9%8E%8F%E9%87%91%E8%84%89%E7%BB%9C.zip",
-      "size": 359700,
-      "sha256": "1517fa347d3231795bddf3b0bfd1d91897b9efb1c2def7745a0a6f9529bcb462"
+      "size": 360866,
+      "sha256": "2347c12d2b9e22f494887b1dfb758b404b5653574089943ef767688af0800dc4"
     },
     {
       "id": "glass-shatter",
@@ -61,8 +61,8 @@
       "description": "按键在细密的织纹上荡开波纹，层层交织后逐渐平静。",
       "preview": "previews/声纹织物.jpg",
       "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E5%A3%B0%E7%BA%B9%E7%BB%87%E7%89%A9.zip",
-      "size": 619340,
-      "sha256": "c2cda9c6eda64adb26eef15191a8b033dd7048e23a4ee54d408a3ad6ff1b2740"
+      "size": 621178,
+      "sha256": "fb7e0af15c4183cd66726d4a773a5372bb7235373b2f5fce1113c62ee3bee960"
     },
     {
       "id": "keycap-glow",
@@ -70,8 +70,8 @@
       "description": "键帽轮廓勾出键盘布局，按下哪一颗键，对应位置就会亮起。",
       "preview": "previews/键影.jpg",
       "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E9%94%AE%E5%BD%B1.zip",
-      "size": 679326,
-      "sha256": "47eefe31c2589837512fcd88eaa2dd7f3a0e0ae3eaded104d5bf7b71a61d37a2"
+      "size": 679295,
+      "sha256": "6f927b78b29789e60023fc70e615997d9a9910640dfe0689ad5f044140d966c5"
     },
     {
       "id": "meridian",
@@ -106,8 +106,8 @@
       "description": "青蓝色的墨纹像潮水一样铺开，按键激起流动的涟漪。",
       "preview": "previews/潮汐绢墨.jpg",
       "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E6%BD%AE%E6%B1%90%E7%BB%A2%E5%A2%A8.zip",
-      "size": 711271,
-      "sha256": "f20eabf08498af767f22d455e9d30504d3c2cb03bfc70b0ddd382b6338a606bb"
+      "size": 713090,
+      "sha256": "88e01aae594f7acd1af12e5eb8969f5529fcb65828c7e570ee36a5b0764f3dd5"
     },
     {
       "id": "stillwater",
@@ -142,8 +142,8 @@
       "description": "灵感源自 Fluid Pixel Cursor：按键与指针在极简像素矩阵中注入真实流体涡旋拖尾，支持暗黑/纸白/炭灰主题、像素格子密度自由调节、单色/双色/多色预设/自选四色/随机色切换，静置自动休眠。",
       "preview": "previews/像素流体矩阵.png",
       "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E5%83%8F%E7%B4%A0%E6%B5%81%E4%BD%93%E7%9F%A9%E9%98%B5.zip",
-      "size": 191255,
-      "sha256": "527886cc55bc65e0747bd1919706723bb6fac006ef7cdf4dc3516f2eee19ecdc"
+      "size": 191381,
+      "sha256": "d9180f4425c0e3fa11df58358cbe9eda88ec5f6431d95957e08ae9750e1bddf9"
     },
     {
       "id": "patatap-custom-7535a978",
@@ -160,8 +160,8 @@
       "description": "移动指针拖出流体尾迹，点击或按键激起彩色溅射。支持泛光、浮雕光影和多种配色。",
       "preview": "previews/流体溅射.png",
       "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E6%B5%81%E4%BD%93%E6%BA%85%E5%B0%84.zip",
-      "size": 1040648,
-      "sha256": "d11d2a180485eef4ac8dadde03db1fe75627fee7162e48ce6924299da4ea92ca"
+      "size": 1043282,
+      "sha256": "7a1f4713f91f86bc06d278bc2d029976afa3045f6e04a5bae3bb6075e8583978"
     },
     {
       "id": "game-of-life",
