@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "id": "lens-matrix-audio",
+  "name": "镜阵音格 · 键帽透镜拾音器",
+  "nameEn": "Lenticular Audio Matrix",
+  "description": "基于 Action75 精确 84 键 layout.json 几何布局与 Windows WASAPI 实时系统拾音：支持双焦水晶键帽透镜折射、倍频像素矩阵频谱及透镜×晶格融合三模式，敲击按键触发跨键帽光学变焦折射波与共振方框。1.0.2：保留 1.0.0 的一键一镜片独立折射，只去掉键帽内镜的小圆环/圆环线；不再改平键内透镜。",
+  "descriptionEn": "Real-time Windows WASAPI audio visualizer locked to the exact 84-key Action75 layout.json geometry. Bifocal glass keycap lenses, octave micro-LED matrix and fused mode. 1.0.2: keeps the 1.0.0 per-key lens refraction; only the small bifocal/Fresnel ring lines are removed (the lens interior is NOT flattened).",
+  "kind": "native",
+  "abi": 2,
+  "renderer": "d3d12",
+  "entry": "wallpaper.dll",
+  "preview": "preview.png",
+  "settings": "settings.json",
+  "desktopOpacityControl": "backgroundOpacity",
+  "packVersion": "1.0.2"
+}

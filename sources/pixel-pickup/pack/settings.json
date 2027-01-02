@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "presentation": "layered",
+  "groups": [
+    {
+      "id": "console",
+      "label": "拾音器",
+      "labelEn": "Pickup",
+      "entity": "拾音器",
+      "entityEn": "Pickup",
+      "advancedLabel": "律动",
+      "advancedLabelEn": "Groove",
+      "controls": [
+        {
+          "id": "heatColorEnabled",
+          "label": "热度换色",
+          "labelEn": "Heat-reactive colours",
+          "type": "toggle",
+          "default": true,
+          "appearance": "enabled"
+        },
+        {
+          "id": "sceneBrightness",
+          "label": "场景亮度",
+          "labelEn": "Scene brightness",
+          "type": "slider",
+          "default": 1.0,
+          "min": 0.0,
+          "max": 2.0,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×",
+          "appearance": "brightness"
+        },
+        {
+          "id": "moodPalette",
+          "label": "热度配色",
+          "labelEn": "Heat palette",
+          "type": "select",
+          "default": 0,
+          "options": [
+            {
+              "value": 0,
+              "label": "棱镜蓝",
+              "labelEn": "Prism Blue"
+            },
+            {
+              "value": 1,
+              "label": "电台琥珀",
+              "labelEn": "Amber Radio"
+            },
+            {
+              "value": 2,
+              "label": "莓果夜色",
+              "labelEn": "Berry Night"
+            },
+            {
+              "value": 3,
+              "label": "橄榄磁带",
+              "labelEn": "Olive Tape"
+            }
+          ],
+          "appearance": "color"
+        },
+        {
+          "id": "motionSpeed",
+          "label": "律动速度",
+          "labelEn": "Groove speed",
+          "type": "slider",
+          "default": 1.0,
+          "min": 0.0,
+          "max": 2.0,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        }
+      ]
+    },
+    {
+      "id": "field",
+      "label": "波形线",
+      "labelEn": "Waveform",
+      "entity": "波形线",
+      "entityEn": "Waveform",
+      "advancedLabel": "波形起伏",
+      "advancedLabelEn": "Wave height",
+      "controls": [
+        {
+          "id": "fieldEnabled",
+          "label": "显示波形线",
+          "labelEn": "Show waveform line",
+          "type": "toggle",
+          "default": true,
+          "appearance": "enabled"
+        },
+        {
+          "id": "fieldBrightness",
+          "label": "波形亮度",
+          "labelEn": "Waveform brightness",
+          "type": "slider",
+          "default": 1.0,
+          "min": 0.0,
+          "max": 2.0,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×",
+          "appearance": "brightness"
+        },
+        {
+          "id": "fieldResponse",
+          "label": "波形起伏",
+          "labelEn": "Wave height",
+          "type": "slider",
+          "default": 1.0,
+          "min": 0.0,
+          "max": 2.0,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        }
+      ]
+    },
+    {
+      "id": "audio",
+      "label": "音乐拾音",
+      "labelEn": "Music Pickup",
+      "entity": "音乐拾音",
+      "entityEn": "Music Pickup",
+      "advancedLabel": "拾音反应",
+      "advancedLabelEn": "Pickup response",
+      "controls": [
+        {
+          "id": "audioEnabled",
+          "label": "拾取系统声音",
+          "labelEn": "Pick up system audio",
+          "type": "toggle",
+          "default": true,
+          "appearance": "enabled"
+        },
+        {
+          "id": "audioGain",
+          "label": "拾音频感度",
+          "labelEn": "Pickup sensitivity",
+          "type": "slider",
+          "default": 1.0,
+          "min": 0.2,
+          "max": 3.0,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "audioTail",
+          "label": "频段余音",
+          "labelEn": "Band tail",
+          "type": "slider",
+          "default": 1.0,
+          "min": 0.25,
+          "max": 2.0,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        }
+      ]
+    },
+    {
+      "id": "peak",
+      "label": "峰值灯",
+      "labelEn": "Peak Lamps",
+      "entity": "峰值灯",
+      "entityEn": "Peak Lamps",
+      "advancedLabel": "峰值保持",
+      "advancedLabelEn": "Peak hold",
+      "controls": [
+        {
+          "id": "peakEnabled",
+          "label": "显示峰值灯",
+          "labelEn": "Show peak lamps",
+          "type": "toggle",
+          "default": true,
+          "appearance": "enabled"
+        },
+        {
+          "id": "peakBrightness",
+          "label": "峰值灯亮度",
+          "labelEn": "Peak lamp brightness",
+          "type": "slider",
+          "default": 1.0,
+          "min": 0.0,
+          "max": 2.0,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×",
+          "appearance": "brightness"
+        },
+        {
+          "id": "peakHold",
+          "label": "峰值停留",
+          "labelEn": "Peak hold time",
+          "type": "slider",
+          "default": 0.35,
+          "min": 0.05,
+          "max": 1.5,
+          "step": 0.05,
+          "unit": "秒",
+          "unitEn": "s"
+        }
+      ]
+    },
+    {
+      "id": "lens",
+      "label": "镜片",
+      "labelEn": "Lens",
+      "entity": "镜片",
+      "entityEn": "Lens",
+      "advancedLabel": "玻璃质感",
+      "advancedLabelEn": "Glass",
+      "controls": [
+        {
+          "id": "lensPolish",
+          "label": "镜面高光",
+          "labelEn": "Surface polish",
+          "type": "slider",
+          "default": 1.0,
+          "min": 0.0,
+          "max": 2.0,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×",
+          "appearance": "brightness"
+        },
+        {
+          "id": "lensChroma",
+          "label": "棱边色散",
+          "labelEn": "Edge dispersion",
+          "type": "slider",
+          "default": 1.0,
+          "min": 0.0,
+          "max": 2.0,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "lensBeam",
+          "label": "彩带亮度",
+          "labelEn": "Caustic ribbons",
+          "type": "slider",
+          "default": 1.0,
+          "min": 0.0,
+          "max": 2.0,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×",
+          "appearance": "brightness"
+        }
+      ]
+    },
+    {
+      "id": "burst",
+      "label": "按键折射",
+      "labelEn": "Key Refraction",
+      "entity": "按键折射",
+      "entityEn": "Key Refraction",
+      "advancedLabel": "折射波",
+      "advancedLabelEn": "Refraction wave",
+      "controls": [
+        {
+          "id": "burstEnabled",
+          "label": "启用按键折射",
+          "labelEn": "Enable key refraction",
+          "type": "toggle",
+          "default": true,
+          "appearance": "enabled"
+        },
+        {
+          "id": "burstBrightness",
+          "label": "星芒亮度",
+          "labelEn": "Spark brightness",
+          "type": "slider",
+          "default": 1.0,
+          "min": 0.0,
+          "max": 2.0,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×",
+          "appearance": "brightness"
+        },
+        {
+          "id": "burstReach",
+          "label": "折射范围",
+          "labelEn": "Ripple reach",
+          "type": "slider",
+          "default": 1.0,
+          "min": 0.45,
+          "max": 1.8,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "burstSpeed",
+          "label": "折射速度",
+          "labelEn": "Ripple speed",
+          "type": "slider",
+          "default": 1.0,
+          "min": 0.35,
+          "max": 2.2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "lensRipple",
+          "label": "折射强度",
+          "labelEn": "Ripple strength",
+          "type": "slider",
+          "default": 1.0,
+          "min": 0.0,
+          "max": 2.0,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        }
+      ]
+    },
+    {
+      "id": "hold",
+      "label": "长按采样",
+      "labelEn": "Hold Sampling",
+      "entity": "长按采样",
+      "entityEn": "Hold Sampling",
+      "advancedLabel": "蓄能与释放",
+      "advancedLabelEn": "Charge & release",
+      "controls": [
+        {
+          "id": "holdEnabled",
+          "label": "启用长按采样",
+          "labelEn": "Enable hold sampling",
+          "type": "toggle",
+          "default": true,
+          "appearance": "enabled"
+        },
+        {
+          "id": "holdBrightness",
+          "label": "蓄能亮度",
+          "labelEn": "Sampling brightness",
+          "type": "slider",
+          "default": 1.0,
+          "min": 0.0,
+          "max": 2.0,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×",
+          "appearance": "brightness"
+        },
+        {
+          "id": "holdChargeTime",
+          "label": "蓄满时间",
+          "labelEn": "Charge time",
+          "type": "slider",
+          "default": 0.55,
+          "min": 0.2,
+          "max": 1.5,
+          "step": 0.05,
+          "unit": "秒",
+          "unitEn": "s"
+        },
+        {
+          "id": "holdPower",
+          "label": "释放倍率",
+          "labelEn": "Release power",
+          "type": "slider",
+          "default": 1.0,
+          "min": 0.4,
+          "max": 2.0,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        }
+      ]
+    },
+    {
+      "id": "overdrive",
+      "label": "热度爆表",
+      "labelEn": "Overheat",
+      "entity": "热度爆表",
+      "entityEn": "Overheat",
+      "advancedLabel": "触发规则",
+      "advancedLabelEn": "Trigger rule",
+      "controls": [
+        {
+          "id": "overdriveEnabled",
+          "label": "启用热度爆表",
+          "labelEn": "Enable overheat",
+          "type": "toggle",
+          "default": true,
+          "appearance": "enabled"
+        },
+        {
+          "id": "overdrivePower",
+          "label": "爆表强度",
+          "labelEn": "Overheat strength",
+          "type": "slider",
+          "default": 1.0,
+          "min": 0.4,
+          "max": 2.0,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×",
+          "appearance": "brightness"
+        },
+        {
+          "id": "overdriveThreshold",
+          "label": "触发连击",
+          "labelEn": "Trigger combo",
+          "type": "slider",
+          "default": 6,
+          "min": 3,
+          "max": 16,
+          "step": 1,
+          "unit": "次",
+          "unitEn": "keys"
+        },
+        {
+          "id": "overdriveWindow",
+          "label": "连击窗口",
+          "labelEn": "Combo window",
+          "type": "slider",
+          "default": 1.35,
+          "min": 0.5,
+          "max": 2.5,
+          "step": 0.05,
+          "unit": "秒",
+          "unitEn": "s"
+        }
+      ]
+    }
+  ]
+}

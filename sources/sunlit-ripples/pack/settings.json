@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "presentation": "layered",
+  "groups": [
+    {
+      "id": "waterSurface",
+      "label": "水镜波浪与棱镜色散",
+      "labelEn": "Crystal Waves & Dispersion",
+      "entity": "水镜波浪",
+      "entityEn": "Crystal Waves",
+      "advancedLabel": "三维波浪与光学参数",
+      "advancedLabelEn": "3D Wave & Optical Tuning",
+      "controls": [
+        {
+          "id": "waterPalette",
+          "label": "水光风格",
+          "labelEn": "Water light style",
+          "type": "select",
+          "appearance": "style",
+          "surface": "foreground",
+          "default": 0,
+          "options": [
+            { "value": 0, "label": "日光水银棱镜", "labelEn": "Sunlit Mercury Prism" },
+            { "value": 1, "label": "晴空浅海晴波", "labelEn": "Crystal Aqua Pool" },
+            { "value": 2, "label": "黑曜液镜彩光", "labelEn": "Obsidian Glass Prism" },
+            { "value": 3, "label": "深海圣光折射", "labelEn": "Abyssal Sunbeams" }
+          ]
+        },
+        {
+          "id": "sunlightIntensity",
+          "label": "波光亮度",
+          "labelEn": "Sunlight shimmer",
+          "type": "slider",
+          "appearance": "brightness",
+          "surface": "foreground",
+          "default": 1.15,
+          "min": 0,
+          "max": 2.2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "surfaceOpacity",
+          "label": "水镜不透明度",
+          "labelEn": "Water surface opacity",
+          "type": "slider",
+          "appearance": "opacity",
+          "surface": "foreground",
+          "default": 100,
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%",
+          "unitEn": "%"
+        },
+        {
+          "id": "prismDispersion",
+          "label": "棱镜彩虹色散",
+          "labelEn": "Prism dispersion",
+          "type": "slider",
+          "appearance": "saturation",
+          "surface": "foreground",
+          "default": 1.2,
+          "min": 0,
+          "max": 2.4,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "sparkleIntensity",
+          "label": "星芒碎光强度",
+          "labelEn": "Star glint sparkles",
+          "type": "slider",
+          "appearance": "glow",
+          "surface": "foreground",
+          "default": 1.15,
+          "min": 0,
+          "max": 2.2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "waveSpeed",
+          "label": "波浪流速",
+          "labelEn": "Wave motion speed",
+          "type": "slider",
+          "surface": "foreground",
+          "default": 1,
+          "min": 0,
+          "max": 2.5,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "waveHeight",
+          "label": "浪峰起伏",
+          "labelEn": "Wave height",
+          "type": "slider",
+          "surface": "foreground",
+          "default": 1,
+          "min": 0.4,
+          "max": 1.7,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "waveScale",
+          "label": "波浪尺度",
+          "labelEn": "Wave scale",
+          "type": "slider",
+          "surface": "foreground",
+          "default": 1,
+          "min": 0.6,
+          "max": 1.6,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "sunX",
+          "label": "阳光水平方向",
+          "labelEn": "Sun azimuth",
+          "type": "slider",
+          "surface": "foreground",
+          "default": 0.42,
+          "min": 0.05,
+          "max": 0.95,
+          "step": 0.01
+        },
+        {
+          "id": "sunbeamDepth",
+          "label": "水下丁达尔光束",
+          "labelEn": "Underwater sunbeams",
+          "type": "slider",
+          "appearance": "glow",
+          "surface": "foreground",
+          "default": 0.65,
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        }
+      ]
+    },
+    {
+      "id": "ripplePhysics",
+      "label": "按键三维涟漪互动",
+      "labelEn": "3D Key Ripple Physics",
+      "entity": "三维涟漪",
+      "entityEn": "3D Ripples",
+      "advancedLabel": "水波物理与涌动",
+      "advancedLabelEn": "Ripple Dynamics",
+      "controls": [
+        {
+          "id": "rippleAmplitude",
+          "label": "按键涟漪幅度",
+          "labelEn": "Key ripple amplitude",
+          "type": "slider",
+          "appearance": "brightness",
+          "surface": "foreground",
+          "default": 1.2,
+          "min": 0,
+          "max": 2.2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "rippleSpeed",
+          "label": "涟漪扩散速度",
+          "labelEn": "Ripple speed",
+          "type": "slider",
+          "surface": "foreground",
+          "default": 1,
+          "min": 0.4,
+          "max": 2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "holdUpwelling",
+          "label": "长按水下涌泉",
+          "labelEn": "Hold buoyant upwelling",
+          "type": "toggle",
+          "surface": "foreground",
+          "default": true
+        },
+        {
+          "id": "spaceSwell",
+          "label": "空格全屏阳光涌浪",
+          "labelEn": "Spacebar sunlit swell",
+          "type": "toggle",
+          "surface": "foreground",
+          "default": true
+        },
+        {
+          "id": "rippleSparkle",
+          "label": "涟漪碎光增强",
+          "labelEn": "Ripple glint boost",
+          "type": "slider",
+          "appearance": "glow",
+          "surface": "foreground",
+          "default": 1.15,
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        }
+      ]
+    },
+    {
+      "id": "underwaterVoid",
+      "label": "深水基底与透明合成",
+      "labelEn": "Deep Water & Transparency",
+      "entity": "深水基底",
+      "entityEn": "Deep Water",
+      "advancedLabel": "底色与透明控制",
+      "advancedLabelEn": "Depth Tone & Opacity",
+      "controls": [
+        {
+          "id": "backgroundBrightness",
+          "label": "背景亮度",
+          "labelEn": "Background brightness",
+          "type": "slider",
+          "appearance": "brightness",
+          "surface": "background",
+          "advanced": false,
+          "default": 100,
+          "min": 0,
+          "max": 200,
+          "step": 1,
+          "unit": "%",
+          "unitEn": "%"
+        },
+        {
+          "id": "backgroundOpacity",
+          "label": "背景不透明度",
+          "labelEn": "Background opacity",
+          "type": "slider",
+          "appearance": "opacity",
+          "surface": "background",
+          "advanced": false,
+          "default": 100,
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%",
+          "unitEn": "%"
+        },
+        {
+          "id": "waterHue",
+          "label": "水色色相偏移",
+          "labelEn": "Water hue shift",
+          "type": "slider",
+          "appearance": "hue",
+          "surface": "background",
+          "default": 0,
+          "min": 0,
+          "max": 360,
+          "step": 1,
+          "unit": "°",
+          "unitEn": "°"
+        },
+        {
+          "id": "troughDepth",
+          "label": "波谷暗曜深度",
+          "labelEn": "Trough mirror depth",
+          "type": "slider",
+          "surface": "background",
+          "default": 1,
+          "min": 0.2,
+          "max": 1.8,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "microGlitter",
+          "label": "水下浮尘微光",
+          "labelEn": "Underwater micro-glitter",
+          "type": "slider",
+          "appearance": "glow",
+          "surface": "background",
+          "default": 0.85,
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        }
+      ]
+    }
+  ]
+}

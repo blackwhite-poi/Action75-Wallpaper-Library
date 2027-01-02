@@ -1,0 +1,263 @@
+{
+  "version": 1,
+  "presentation": "layered",
+  "groups": [
+    {
+      "id": "fluidStyle",
+      "label": "流光流体与材质风格",
+      "labelEn": "Opal Fluid & Style",
+      "entity": "流光流体",
+      "entityEn": "Opal Fluid",
+      "advancedLabel": "流体力学与丝纹质感",
+      "advancedLabelEn": "Fluid Dynamics & Texture",
+      "controls": [
+        {
+          "id": "fluidPalette",
+          "label": "流体风格",
+          "labelEn": "Fluid style",
+          "type": "select",
+          "appearance": "style",
+          "surface": "foreground",
+          "default": 0,
+          "options": [
+            { "value": 0, "label": "曜墨虹流", "labelEn": "Obsidian Opal" },
+            { "value": 1, "label": "釉瓷流光", "labelEn": "Porcelain Opal" },
+            { "value": 2, "label": "烟墨虹隙", "labelEn": "Smokey Ink Rift" },
+            { "value": 3, "label": "极光液汞", "labelEn": "Liquid Prism" }
+          ]
+        },
+        {
+          "id": "opalBrightness",
+          "label": "虹彩流光亮度",
+          "labelEn": "Opal luminance",
+          "type": "slider",
+          "appearance": "brightness",
+          "surface": "foreground",
+          "default": 1.45,
+          "min": 0,
+          "max": 3,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "fluidOpacity",
+          "label": "流彩不透明度",
+          "labelEn": "Fluid opacity",
+          "type": "slider",
+          "appearance": "opacity",
+          "surface": "foreground",
+          "default": 100,
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%",
+          "unitEn": "%"
+        },
+        {
+          "id": "iridescence",
+          "label": "蛋白石虹彩饱和度",
+          "labelEn": "Opal iridescence",
+          "type": "slider",
+          "appearance": "saturation",
+          "surface": "foreground",
+          "default": 1.15,
+          "min": 0,
+          "max": 2.2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "glitterAmount",
+          "label": "星屑珠光微闪",
+          "labelEn": "Prism glitter flecks",
+          "type": "slider",
+          "appearance": "glow",
+          "surface": "foreground",
+          "default": 1.1,
+          "min": 0,
+          "max": 2.2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "reliefGloss",
+          "label": "胶面浮雕光泽",
+          "labelEn": "Resin relief gloss",
+          "type": "slider",
+          "surface": "foreground",
+          "default": 1.05,
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "veinSharpness",
+          "label": "大理石墨丝锐度",
+          "labelEn": "Marble vein detail",
+          "type": "slider",
+          "surface": "foreground",
+          "default": 1.15,
+          "min": 0.3,
+          "max": 2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "flowSpeed",
+          "label": "流体涌动速度",
+          "labelEn": "Fluid drift speed",
+          "type": "slider",
+          "surface": "foreground",
+          "default": 1,
+          "min": 0,
+          "max": 2.5,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "turbulence",
+          "label": "涡旋卷曲强度",
+          "labelEn": "Vorticity curl",
+          "type": "slider",
+          "surface": "foreground",
+          "default": 1.1,
+          "min": 0,
+          "max": 2.2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "viscosity",
+          "label": "流体黏稠回弹",
+          "labelEn": "Fluid viscosity",
+          "type": "slider",
+          "surface": "foreground",
+          "default": 1,
+          "min": 0.3,
+          "max": 2.2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        }
+      ]
+    },
+    {
+      "id": "fluidInteraction",
+      "label": "按键搅动与拖拽拉花",
+      "labelEn": "Key Swirls & Drag Painting",
+      "entity": "流体交互",
+      "entityEn": "Fluid Interaction",
+      "advancedLabel": "按键冲量与旋涡规则",
+      "advancedLabelEn": "Impulse & Vortex Physics",
+      "controls": [
+        {
+          "id": "keyForce",
+          "label": "按键搅动力度",
+          "labelEn": "Key swirl force",
+          "type": "slider",
+          "appearance": "brightness",
+          "surface": "foreground",
+          "default": 1.25,
+          "min": 0,
+          "max": 2.4,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "keyPigment",
+          "label": "按键流彩注入",
+          "labelEn": "Key opal injection",
+          "type": "slider",
+          "appearance": "glow",
+          "surface": "foreground",
+          "default": 1.15,
+          "min": 0,
+          "max": 2.2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "holdVortex",
+          "label": "长按珠光旋涡",
+          "labelEn": "Hold opal vortex",
+          "type": "toggle",
+          "surface": "foreground",
+          "default": true
+        },
+        {
+          "id": "spaceSurge",
+          "label": "空格全屏流河涌动",
+          "labelEn": "Spacebar river surge",
+          "type": "toggle",
+          "surface": "foreground",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "obsidianBase",
+      "label": "墨底色调与透明叠加",
+      "labelEn": "Resin Base & Opacity",
+      "entity": "墨底背景",
+      "entityEn": "Resin Base",
+      "advancedLabel": "底色色相与透明控制",
+      "advancedLabelEn": "Hue & Opacity Controls",
+      "controls": [
+        {
+          "id": "backgroundBrightness",
+          "label": "背景亮度",
+          "labelEn": "Background brightness",
+          "type": "slider",
+          "appearance": "brightness",
+          "surface": "background",
+          "advanced": false,
+          "default": 100,
+          "min": 0,
+          "max": 200,
+          "step": 1,
+          "unit": "%",
+          "unitEn": "%"
+        },
+        {
+          "id": "backgroundOpacity",
+          "label": "背景不透明度",
+          "labelEn": "Background opacity",
+          "type": "slider",
+          "appearance": "opacity",
+          "surface": "background",
+          "advanced": false,
+          "default": 100,
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%",
+          "unitEn": "%"
+        },
+        {
+          "id": "opalHue",
+          "label": "全息虹彩色相偏移",
+          "labelEn": "Opal hue shift",
+          "type": "slider",
+          "appearance": "hue",
+          "surface": "foreground",
+          "default": 0,
+          "min": 0,
+          "max": 360,
+          "step": 1,
+          "unit": "°",
+          "unitEn": "°"
+        }
+      ]
+    }
+  ]
+}

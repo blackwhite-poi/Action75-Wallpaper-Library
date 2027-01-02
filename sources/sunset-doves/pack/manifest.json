@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "id": "sunset-doves",
+  "name": "晴暮飞鸽",
+  "nameEn": "Sunset Doves",
+  "kind": "native",
+  "abi": 2,
+  "renderer": "d3d12",
+  "entry": "wallpaper.dll",
+  "settings": "settings.json",
+  "preview": "preview.png",
+  "description": "动漫油画风夕阳蓝天与慢飘积云；敲击键盘惊起沐浴在金色暮光中的白鸽群，穿云振翅而去。",
+  "descriptionEn": "Painterly anime sunset blue sky with slowly drifting golden-rose cumulus clouds; keystrokes launch sunlit white doves soaring across the sky.",
+  "author": "Action75 Custom",
+  "packVersion": "1.0.0",
+  "desktopOpacityControl": "backgroundOpacity",
+  "wakeOnKey": true
+}

@@ -1,0 +1,385 @@
+{
+  "version": 1,
+  "presentation": "layered",
+  "groups": [
+    {
+      "id": "lensAndMode",
+      "label": "镜片与模式",
+      "labelEn": "Lens & Mode",
+      "entity": "镜阵音格",
+      "entityEn": "Lenticular Matrix",
+      "advancedLabel": "按键折射与镜片光学",
+      "advancedLabelEn": "Key Refraction & Optics",
+      "controls": [
+        {
+          "id": "displayMode",
+          "type": "select",
+          "label": "视觉模式",
+          "labelEn": "Display mode",
+          "default": 0,
+          "options": [
+            {
+              "value": 0,
+              "label": "双焦透镜列阵（音浪彩带折射）",
+              "labelEn": "Bifocal Lens Array (Audio Ribbons)"
+            },
+            {
+              "value": 1,
+              "label": "倍频像素矩阵（锐利 LED 拾音）",
+              "labelEn": "Octave Pixel Matrix (Crisp LED)"
+            },
+            {
+              "value": 2,
+              "label": "透镜 × 音格融合（水晶放大像素）",
+              "labelEn": "Fused Lens × Pixel Matrix"
+            }
+          ],
+          "appearance": "style",
+          "surface": "foreground",
+          "advanced": false
+        },
+        {
+          "id": "lensType",
+          "type": "select",
+          "label": "镜片类型",
+          "labelEn": "Lens profile",
+          "default": 0,
+          "options": [
+            {
+              "value": 0,
+              "label": "双焦水晶 (Bifocal)",
+              "labelEn": "Bifocal Crystal"
+            },
+            {
+              "value": 1,
+              "label": "球面凸镜 (Convex)",
+              "labelEn": "Spherical Convex"
+            },
+            {
+              "value": 2,
+              "label": "菲涅尔棱镜 (Fresnel)",
+              "labelEn": "Fresnel Prism"
+            }
+          ],
+          "appearance": "style",
+          "surface": "foreground",
+          "advanced": false
+        },
+        {
+          "id": "brightness",
+          "type": "slider",
+          "label": "画面亮度",
+          "labelEn": "Brightness",
+          "default": 120,
+          "min": 20,
+          "max": 220,
+          "step": 5,
+          "unit": "%",
+          "unitEn": "%",
+          "appearance": "brightness",
+          "surface": "foreground",
+          "advanced": false
+        },
+        {
+          "id": "bloomStrength",
+          "type": "slider",
+          "label": "光学高光辉光",
+          "labelEn": "Optical highlight glow",
+          "default": 0.45,
+          "min": 0.0,
+          "max": 1.5,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×",
+          "appearance": "glow",
+          "surface": "foreground",
+          "advanced": false
+        },
+        {
+          "id": "colorPreset",
+          "type": "select",
+          "label": "色彩主题",
+          "labelEn": "Color preset",
+          "default": 0,
+          "options": [
+            {
+              "value": 0,
+              "label": "群青 · 珊瑚 · 薄荷（透镜经典）",
+              "labelEn": "Ultramarine · Coral · Mint"
+            },
+            {
+              "value": 1,
+              "label": "倍频热力（青蓝 · 翠绿 · 琥珀红）",
+              "labelEn": "Octave Thermal (Cyan · Lime · Red)"
+            },
+            {
+              "value": 2,
+              "label": "北欧极光（翡绿 · 冰青 · 紫罗兰）",
+              "labelEn": "Nordic Aurora (Emerald · Cyan · Violet)"
+            },
+            {
+              "value": 3,
+              "label": "自定义三色（使用下方色块）",
+              "labelEn": "Custom 3-Color"
+            }
+          ],
+          "appearance": "color",
+          "surface": "foreground",
+          "advanced": false
+        },
+        {
+          "id": "colorPrimary",
+          "type": "color",
+          "label": "主色（群青）",
+          "labelEn": "Primary color",
+          "default": [
+            46,
+            98,
+            255
+          ],
+          "appearance": "color",
+          "surface": "foreground",
+          "advanced": false,
+          "visibleWhen": {
+            "id": "colorPreset",
+            "equals": 3
+          }
+        },
+        {
+          "id": "colorSecondary",
+          "type": "color",
+          "label": "次色（珊瑚橙）",
+          "labelEn": "Secondary color",
+          "default": [
+            255,
+            112,
+            68
+          ],
+          "appearance": "color",
+          "surface": "foreground",
+          "advanced": false,
+          "visibleWhen": {
+            "id": "colorPreset",
+            "equals": 3
+          }
+        },
+        {
+          "id": "colorAccent",
+          "type": "color",
+          "label": "高光色（薄荷光）",
+          "labelEn": "Accent color",
+          "default": [
+            132,
+            255,
+            224
+          ],
+          "appearance": "color",
+          "surface": "foreground",
+          "advanced": false,
+          "visibleWhen": {
+            "id": "colorPreset",
+            "equals": 3
+          }
+        },
+        {
+          "id": "influenceRadius",
+          "type": "slider",
+          "label": "按键折射影响范围",
+          "labelEn": "Key refraction radius",
+          "default": 540,
+          "min": 120,
+          "max": 1620,
+          "step": 20,
+          "unit": "px",
+          "unitEn": "px",
+          "surface": "foreground",
+          "advanced": true
+        },
+        {
+          "id": "zoomAmplitude",
+          "type": "slider",
+          "label": "按键变焦幅度",
+          "labelEn": "Key zoom amplitude",
+          "default": 2.6,
+          "min": 0.5,
+          "max": 5.0,
+          "step": 0.1,
+          "unit": "×",
+          "unitEn": "×",
+          "surface": "foreground",
+          "advanced": true
+        },
+        {
+          "id": "dispersion",
+          "type": "slider",
+          "label": "玻璃色散强度",
+          "labelEn": "Chromatic dispersion",
+          "default": 1.15,
+          "min": 0.0,
+          "max": 2.5,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×",
+          "surface": "foreground",
+          "advanced": true
+        },
+        {
+          "id": "ribbonSpeed",
+          "type": "slider",
+          "label": "彩带流速",
+          "labelEn": "Ribbon flow speed",
+          "default": 1.35,
+          "min": 0.1,
+          "max": 3.5,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×",
+          "surface": "foreground",
+          "advanced": true
+        }
+      ]
+    },
+    {
+      "id": "audioCapture",
+      "label": "实时拾音",
+      "labelEn": "Real-Time Audio",
+      "entity": "拾音引擎",
+      "entityEn": "Audio Engine",
+      "advancedLabel": "拾音参数",
+      "advancedLabelEn": "Audio Tuning",
+      "controls": [
+        {
+          "id": "audioGain",
+          "type": "slider",
+          "label": "拾音灵敏度",
+          "labelEn": "Audio sensitivity",
+          "default": 1.4,
+          "min": 0.2,
+          "max": 3.5,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×",
+          "surface": "foreground",
+          "advanced": false
+        },
+        {
+          "id": "autoGain",
+          "type": "toggle",
+          "label": "自动电平均衡 (AGC)",
+          "labelEn": "Auto gain control (AGC)",
+          "default": true,
+          "surface": "foreground",
+          "advanced": false
+        },
+        {
+          "id": "audioSmoothing",
+          "type": "slider",
+          "label": "频谱平滑阻尼",
+          "labelEn": "Spectrum smoothing",
+          "default": 0.65,
+          "min": 0.1,
+          "max": 0.9,
+          "step": 0.05,
+          "surface": "foreground",
+          "advanced": true
+        },
+        {
+          "id": "audioRefraction",
+          "type": "slider",
+          "label": "音频驱动镜片呼吸",
+          "labelEn": "Audio lens breathing",
+          "default": 1.2,
+          "min": 0.0,
+          "max": 2.5,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×",
+          "surface": "foreground",
+          "advanced": true
+        }
+      ]
+    },
+    {
+      "id": "keycapAlignment",
+      "label": "键帽贴合与背景",
+      "labelEn": "Keycap Fit & Background",
+      "entity": "键帽与底板",
+      "entityEn": "Keycaps & Base",
+      "advancedLabel": "键帽微调校准",
+      "advancedLabelEn": "Keycap Alignment",
+      "controls": [
+        {
+          "id": "backgroundOpacity",
+          "type": "slider",
+          "label": "背景不透明度",
+          "labelEn": "Background opacity",
+          "default": 100,
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%",
+          "unitEn": "%",
+          "appearance": "opacity",
+          "surface": "background",
+          "advanced": false
+        },
+        {
+          "id": "lensSize",
+          "type": "slider",
+          "label": "镜片尺寸",
+          "labelEn": "Lens size",
+          "default": 100.0,
+          "min": 75.0,
+          "max": 115.0,
+          "step": 0.5,
+          "unit": "%",
+          "unitEn": "%",
+          "surface": "foreground",
+          "advanced": false
+        },
+        {
+          "id": "cornerRadius",
+          "type": "slider",
+          "label": "键帽圆角",
+          "labelEn": "Keycap corner radius",
+          "default": 14,
+          "min": 2,
+          "max": 26,
+          "step": 1,
+          "unit": "px",
+          "unitEn": "px",
+          "surface": "foreground",
+          "advanced": true
+        },
+        {
+          "id": "offsetX",
+          "type": "slider",
+          "label": "横向微调",
+          "labelEn": "Horizontal offset",
+          "default": 0,
+          "min": -80,
+          "max": 80,
+          "step": 1,
+          "unit": "px",
+          "unitEn": "px",
+          "surface": "foreground",
+          "advanced": true
+        },
+        {
+          "id": "offsetY",
+          "type": "slider",
+          "label": "纵向微调",
+          "labelEn": "Vertical offset",
+          "default": 0,
+          "min": -60,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "unitEn": "px",
+          "surface": "foreground",
+          "advanced": true
+        }
+      ]
+    }
+  ]
+}

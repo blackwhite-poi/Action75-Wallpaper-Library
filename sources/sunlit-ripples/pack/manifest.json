@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "id": "sunlit-ripples",
+  "name": "浮光水镜",
+  "nameEn": "Sunlit Ripples",
+  "kind": "native",
+  "abi": 2,
+  "renderer": "d3d12",
+  "entry": "wallpaper.dll",
+  "settings": "settings.json",
+  "preview": "preview.png",
+  "description": "实时 3D 光线步进雕塑级液态水晶水波；阳光自水面倾泻而下，波峰闪耀星芒碎光、波谷呈现水银暗曜镜面与全光谱棱镜色散，按键在真实三维水面激起扩散涟漪与波光星闪。",
+  "descriptionEn": "Real-time 3D raymarched sculptural liquid-crystal waves lit by overhead sunlight; glossy obsidian-silver wave bowls rimmed with full-spectrum prism dispersion and 4-point sunlit star glints, while keystrokes launch true 3D surface ripples and caustic sparkles.",
+  "author": "Action75 Custom",
+  "packVersion": "1.0.0",
+  "desktopOpacityControl": "backgroundOpacity",
+  "wakeOnKey": true
+}

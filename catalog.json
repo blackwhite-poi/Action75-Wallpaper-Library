@@ -170,6 +170,66 @@
       "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E7%94%9F%E5%91%BD%E6%B8%B8%E6%88%8F.zip",
       "size": 540991,
       "sha256": "cb3904acc49c69ec0cefcb36e478c4dcb7d719990f79f7354fa36c21f7ac419f"
+    },
+    {
+      "id": "lens-matrix-audio",
+      "name": "镜阵音格",
+      "nameEn": "Lenticular Audio Matrix",
+      "description": "基于 Action75 84 键精确几何布局与 Windows WASAPI 实时系统拾音：提供双焦水晶键帽透镜折射、倍频像素矩阵频谱及透镜×晶格融合三模式，敲击按键触发跨键帽光学变焦折射波与共振方框。",
+      "preview": "previews/镜阵音格.jpg",
+      "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E9%95%9C%E9%98%B5%E9%9F%B3%E6%A0%BC.zip",
+      "size": 1643021,
+      "sha256": "4150a198accbf53a087b6838710148fcc298dd85cbb9ce7c12ab0586d73b07b4"
+    },
+    {
+      "id": "pixel-pickup",
+      "name": "透镜拾音器",
+      "nameEn": "Lens Pickup",
+      "description": "96×36 玻璃微透镜阵与倍频热力频谱：16 段 FFT 平滑插值成连续流动的频谱天际线与悬浮峰值灯，32 点示波化成香槟光带，按键点亮珊瑚星芒并荡开穿过镜片的折射波。",
+      "preview": "previews/透镜拾音器.jpg",
+      "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E9%80%8F%E9%95%9C%E6%8B%BE%E9%9F%B3%E5%99%A8.zip",
+      "size": 535115,
+      "sha256": "440569e334a2bd2738ace153eead33765b1c2f91d5c7400417b1cdcc6bcd43f1"
+    },
+    {
+      "id": "opal-fluid",
+      "name": "流光曜墨",
+      "nameEn": "Opal Fluid",
+      "description": "基于实时 GPU Navier-Stokes 流体解算的全息蛋白石流彩壁纸；黑曜墨底、珠光白丝与蛋白石虹彩随按键与指针真实旋卷拉花，内置曜墨虹流、釉瓷流光、烟墨虹隙与极光液汞四套风格。",
+      "preview": "previews/流光曜墨.jpg",
+      "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E6%B5%81%E5%85%89%E6%9B%9C%E5%A2%A8.zip",
+      "size": 2249393,
+      "sha256": "cdf741749901650380e1887f79aa113c1cd038a6d2907a4a81a00b1320e5d898"
+    },
+    {
+      "id": "sunlit-ripples",
+      "name": "浮光水镜",
+      "nameEn": "Sunlit Ripples",
+      "description": "实时 3D 光线步进雕塑级液态水晶水波；阳光自水面倾泻而下，波峰闪耀星芒碎光、波谷呈现水银暗曜镜面与全光谱棱镜色散，按键在三维水面激起扩散涟漪。",
+      "preview": "previews/浮光水镜.jpg",
+      "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E6%B5%AE%E5%85%89%E6%B0%B4%E9%95%9C.zip",
+      "size": 1898414,
+      "sha256": "d1fe71af0e0535ffec71c4cd5b9a4153a987ba771f11535a58968d9a4cbfcc63"
+    },
+    {
+      "id": "sunset-doves",
+      "name": "晴暮飞鸽",
+      "nameEn": "Sunset Doves",
+      "description": "动漫油画风夕阳蓝天与慢飘积云；敲击键盘惊起沐浴在金色暮光中的白鸽群，穿云振翅而去。",
+      "preview": "previews/晴暮飞鸽.jpg",
+      "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E6%99%B4%E6%9A%AE%E9%A3%9E%E9%B8%BD.zip",
+      "size": 2962066,
+      "sha256": "607d61cc04af3e977ac0fb300ec3d9ba949617eb4120f2a2a48e14c137d1712a"
+    },
+    {
+      "id": "underwater-canopy",
+      "name": "水底光界",
+      "nameEn": "Underwater Realm",
+      "description": "潜入水体中层的 3D 水下双景壁纸：上方是波光起伏的斯涅尔窗与水银棱镜水面，下方是承接实时折射虹彩焦散光网的立体沙岩水底，中层由丁达尔光柱与上升气泡连接。",
+      "preview": "previews/水底光界.jpg",
+      "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E6%B0%B4%E5%BA%95%E5%85%89%E7%95%8C.zip",
+      "size": 2089112,
+      "sha256": "695e436c380ea42a0b1cad3bde72ffb5d7c92bc1d551abb3047d683da96888de"
     }
   ]
 }
