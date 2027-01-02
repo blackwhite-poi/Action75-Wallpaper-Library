@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "pixel-pickup",
+  "name": "透镜拾音器",
+  "nameEn": "Lens Pickup",
+  "description": "96×36 玻璃微透镜阵 + 倍频器式热力频谱：16 段 FFT 用 Catmull-Rom 插值到全部 96 列，形成一条连续流动的频谱天际线（无分塔、无竖缝）；底部冷青、中段薄荷绿、高处柠檬黄、峰值珊瑚橙，峰值灯悬在塔顶停留再回落。32 点示波化成横贯镜阵的香槟色光带；按键先亮珊瑚星芒，再荡开一圈空心方环与穿过镜片、弯折彩带的折射波。",
+  "descriptionEn": "A 96 x 36 glass micro-lens array with an Octave-inspired thermal spectrum: 16 FFT bands are Catmull-Rom interpolated across all 96 lenses into one continuous peak skyline (no block towers, no vertical seams). Cool cyan base, mint-green middle, lime-yellow upper and coral-orange peaks; a dotted line of floating peak-hold lamps hangs above the bars. 32 oscilloscope samples form a champagne light seam. A key press lights a coral spark, throws a hollow square ring and sends a refraction wave through the glass that bends the ribbons.",
+  "kind": "native",
+  "abi": 1,
+  "renderer": "d3d11",
+  "entry": "wallpaper.dll",
+  "settings": "settings.json",
+  "preview": "cover.jpg",
+  "packVersion": "1.2.3"
+}

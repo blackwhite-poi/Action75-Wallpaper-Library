@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "presentation": "layered",
+  "groups": [
+    {
+      "id": "canopyOptics",
+      "label": "水面光穹与阳光折射",
+      "labelEn": "Water Surface & Sunlight",
+      "entity": "水面光穹",
+      "entityEn": "Water Surface",
+      "advancedLabel": "水面波浪与入射角度",
+      "advancedLabelEn": "Surface Waves & Sun Angle",
+      "controls": [
+        {
+          "id": "canopyPalette",
+          "label": "水下风格",
+          "labelEn": "Underwater style",
+          "type": "select",
+          "appearance": "style",
+          "surface": "foreground",
+          "default": 0,
+          "options": [
+            { "value": 0, "label": "曜镜水界", "labelEn": "Prism Abyss" },
+            { "value": 1, "label": "晴海浅滩", "labelEn": "Sunlit Shallows" },
+            { "value": 2, "label": "深渊圣光", "labelEn": "Deep Cathedral" },
+            { "value": 3, "label": "黑曜流光", "labelEn": "Obsidian Reef" }
+          ]
+        },
+        {
+          "id": "sunlightIntensity",
+          "label": "阳光总亮度",
+          "labelEn": "Sunlight intensity",
+          "type": "slider",
+          "appearance": "brightness",
+          "surface": "foreground",
+          "default": 1.15,
+          "min": 0,
+          "max": 2.2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "canopyOpacity",
+          "label": "水景不透明度",
+          "labelEn": "Scene opacity",
+          "type": "slider",
+          "appearance": "opacity",
+          "surface": "foreground",
+          "default": 100,
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%",
+          "unitEn": "%"
+        },
+        {
+          "id": "prismDispersion",
+          "label": "棱镜彩虹色散",
+          "labelEn": "Prism dispersion",
+          "type": "slider",
+          "appearance": "saturation",
+          "surface": "foreground",
+          "default": 1.25,
+          "min": 0,
+          "max": 2.4,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "godRayIntensity",
+          "label": "丁达尔水下光柱",
+          "labelEn": "Volumetric sunbeams",
+          "type": "slider",
+          "appearance": "glow",
+          "surface": "foreground",
+          "default": 1.15,
+          "min": 0,
+          "max": 2.2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "sparkleIntensity",
+          "label": "星芒波光碎闪",
+          "labelEn": "Star glint sparkles",
+          "type": "slider",
+          "appearance": "glow",
+          "surface": "foreground",
+          "default": 1.15,
+          "min": 0,
+          "max": 2.2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "waveSpeed",
+          "label": "波浪涌动速度",
+          "labelEn": "Wave motion speed",
+          "type": "slider",
+          "surface": "foreground",
+          "default": 1,
+          "min": 0,
+          "max": 2.5,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "waveHeight",
+          "label": "水面起伏幅度",
+          "labelEn": "Surface wave height",
+          "type": "slider",
+          "surface": "foreground",
+          "default": 1,
+          "min": 0.4,
+          "max": 1.7,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "waveScale",
+          "label": "波浪尺度",
+          "labelEn": "Wave scale",
+          "type": "slider",
+          "surface": "foreground",
+          "default": 1,
+          "min": 0.6,
+          "max": 1.6,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "sunX",
+          "label": "头顶太阳位置",
+          "labelEn": "Overhead sun X",
+          "type": "slider",
+          "surface": "foreground",
+          "default": 0.48,
+          "min": 0.08,
+          "max": 0.92,
+          "step": 0.01
+        }
+      ]
+    },
+    {
+      "id": "seabedOptics",
+      "label": "水底地形与焦散光网",
+      "labelEn": "Seabed & Caustic Web",
+      "entity": "水底焦散",
+      "entityEn": "Seabed Floor",
+      "advancedLabel": "水底起伏与细节",
+      "advancedLabelEn": "Seabed Relief Details",
+      "controls": [
+        {
+          "id": "seabedCaustics",
+          "label": "水底焦散强度",
+          "labelEn": "Seabed caustics",
+          "type": "slider",
+          "appearance": "glow",
+          "surface": "foreground",
+          "default": 1.25,
+          "min": 0,
+          "max": 2.4,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "seabedRelief",
+          "label": "水底沙脊起伏",
+          "labelEn": "Seabed dune relief",
+          "type": "slider",
+          "surface": "foreground",
+          "default": 1,
+          "min": 0.3,
+          "max": 1.8,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "seabedDetail",
+          "label": "水底岩沙质感",
+          "labelEn": "Rock & sand detail",
+          "type": "slider",
+          "surface": "foreground",
+          "default": 1.15,
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        }
+      ]
+    },
+    {
+      "id": "underwaterInteraction",
+      "label": "水下按键涟漪与气泡",
+      "labelEn": "Key Ripples & Bubbles",
+      "entity": "水下互动",
+      "entityEn": "Underwater Ripples",
+      "advancedLabel": "水面水底联动与浮泡",
+      "advancedLabelEn": "Coupled Waves & Bubbles",
+      "controls": [
+        {
+          "id": "rippleAmplitude",
+          "label": "按键涟漪强度",
+          "labelEn": "Key ripple strength",
+          "type": "slider",
+          "appearance": "brightness",
+          "surface": "foreground",
+          "default": 1.2,
+          "min": 0,
+          "max": 2.2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "rippleSpeed",
+          "label": "涟漪扩散速度",
+          "labelEn": "Ripple speed",
+          "type": "slider",
+          "surface": "foreground",
+          "default": 1,
+          "min": 0.4,
+          "max": 2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "bubbleAmount",
+          "label": "水底上升微气泡",
+          "labelEn": "Rising crystal bubbles",
+          "type": "slider",
+          "appearance": "glow",
+          "surface": "foreground",
+          "default": 1,
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "holdAirPocket",
+          "label": "长按水下气泡涡流",
+          "labelEn": "Hold buoyant plume",
+          "type": "toggle",
+          "surface": "foreground",
+          "default": true
+        },
+        {
+          "id": "spaceSwell",
+          "label": "空格全海潮汐涌浪",
+          "labelEn": "Spacebar ocean swell",
+          "type": "toggle",
+          "surface": "foreground",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "deepWaterVolume",
+      "label": "深水水体与透明合成",
+      "labelEn": "Deep Water Volume",
+      "entity": "深水水体",
+      "entityEn": "Deep Water",
+      "advancedLabel": "水体色相与透明控制",
+      "advancedLabelEn": "Water Tone & Opacity",
+      "controls": [
+        {
+          "id": "backgroundBrightness",
+          "label": "背景亮度",
+          "labelEn": "Background brightness",
+          "type": "slider",
+          "appearance": "brightness",
+          "surface": "background",
+          "advanced": false,
+          "default": 100,
+          "min": 0,
+          "max": 200,
+          "step": 1,
+          "unit": "%",
+          "unitEn": "%"
+        },
+        {
+          "id": "backgroundOpacity",
+          "label": "背景不透明度",
+          "labelEn": "Background opacity",
+          "type": "slider",
+          "appearance": "opacity",
+          "surface": "background",
+          "advanced": false,
+          "default": 100,
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%",
+          "unitEn": "%"
+        },
+        {
+          "id": "waterHue",
+          "label": "水体色相偏移",
+          "labelEn": "Water hue shift",
+          "type": "slider",
+          "appearance": "hue",
+          "surface": "background",
+          "default": 0,
+          "min": 0,
+          "max": 360,
+          "step": 1,
+          "unit": "°",
+          "unitEn": "°"
+        },
+        {
+          "id": "depthClarity",
+          "label": "水体清澈度",
+          "labelEn": "Water clarity",
+          "type": "slider",
+          "surface": "background",
+          "default": 1,
+          "min": 0.3,
+          "max": 1.8,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        },
+        {
+          "id": "suspendedDust",
+          "label": "水下浮尘光点",
+          "labelEn": "Suspended sunlit motes",
+          "type": "slider",
+          "appearance": "glow",
+          "surface": "background",
+          "default": 0.9,
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "unit": "×",
+          "unitEn": "×"
+        }
+      ]
+    }
+  ]
+}

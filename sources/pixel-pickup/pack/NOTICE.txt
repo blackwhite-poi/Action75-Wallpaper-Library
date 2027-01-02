@@ -1,0 +1,5 @@
+LENS PICKUP / 透镜拾音器 1.2.3 — Pixel Pickup fused with the glass-lens language of Action75's 'Lenticular / 透镜列阵' wallpaper.
+Personal, non-commercial use. The 96 x 36 rounded glass micro-lens array, 96-column continuous thermal spectrum, peak-hold lamps, hollow square key rings, procedural lens bevel / sheen / speculars, refracted caustic ribbons, chromatic rims, audio-reactive FFT spectrum and oscilloscope, key refraction ripple, hold register, overheat and palette ramps were written for this pack. No external images, fonts, audio or third-party artwork are embedded; the design language of 'Lenticular / kb-lenticular' and the thermal ramp / peak lamps / square key rings of 'Octave Rail / kb-octave' were studied only as visual references, with no assets or code reused.
+
+Native plug-in includes nlohmann/json 3.12.0 (MIT, Copyright 2013-2025 Niels Lohmann).
+Action75 Wallpaper native author ABI by blackwhite-poi (Apache-2.0).

@@ -179,7 +179,7 @@
       "preview": "previews/镜阵音格.jpg",
       "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E9%95%9C%E9%98%B5%E9%9F%B3%E6%A0%BC.zip",
       "size": 1643021,
-      "sha256": "f3418739fbac45f7f541ec551fde55e229e1ecad5b9de80217c1c62c064e5a53"
+      "sha256": "4150a198accbf53a087b6838710148fcc298dd85cbb9ce7c12ab0586d73b07b4"
     },
     {
       "id": "pixel-pickup",
@@ -188,8 +188,8 @@
       "description": "96×36 玻璃微透镜阵与倍频热力频谱：16 段 FFT 平滑插值成连续流动的频谱天际线与悬浮峰值灯，32 点示波化成香槟光带，按键点亮珊瑚星芒并荡开穿过镜片的折射波。",
       "preview": "previews/透镜拾音器.jpg",
       "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E9%80%8F%E9%95%9C%E6%8B%BE%E9%9F%B3%E5%99%A8.zip",
-      "size": 960499,
-      "sha256": "a984e8be0f0ec354a9669892f3fd2393a1a45e8c6d327ff4a082cd95552e2625"
+      "size": 535115,
+      "sha256": "440569e334a2bd2738ace153eead33765b1c2f91d5c7400417b1cdcc6bcd43f1"
     },
     {
       "id": "opal-fluid",
@@ -199,7 +199,7 @@
       "preview": "previews/流光曜墨.jpg",
       "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E6%B5%81%E5%85%89%E6%9B%9C%E5%A2%A8.zip",
       "size": 2249393,
-      "sha256": "e007e4d1b82273094a369dc203bd267003512b6cdef9e0536765794bd3f62cda"
+      "sha256": "cdf741749901650380e1887f79aa113c1cd038a6d2907a4a81a00b1320e5d898"
     },
     {
       "id": "sunlit-ripples",
@@ -209,7 +209,7 @@
       "preview": "previews/浮光水镜.jpg",
       "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E6%B5%AE%E5%85%89%E6%B0%B4%E9%95%9C.zip",
       "size": 1898414,
-      "sha256": "d3999457e92ed3d641eb3d6fe1ea59fd09b206341c57a987ccc6658cb7cac748"
+      "sha256": "d1fe71af0e0535ffec71c4cd5b9a4153a987ba771f11535a58968d9a4cbfcc63"
     },
     {
       "id": "sunset-doves",
@@ -219,7 +219,7 @@
       "preview": "previews/晴暮飞鸽.jpg",
       "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E6%99%B4%E6%9A%AE%E9%A3%9E%E9%B8%BD.zip",
       "size": 2962066,
-      "sha256": "4b348c2b5904ecd396e2b625b2447c48ed2cc85ebb1ff7a17f90f179ee195a6e"
+      "sha256": "607d61cc04af3e977ac0fb300ec3d9ba949617eb4120f2a2a48e14c137d1712a"
     },
     {
       "id": "underwater-canopy",
@@ -229,7 +229,7 @@
       "preview": "previews/水底光界.jpg",
       "download": "https://raw.githubusercontent.com/blackwhite-poi/Action75-Wallpaper-Library/main/packs/%E6%B0%B4%E5%BA%95%E5%85%89%E7%95%8C.zip",
       "size": 2089112,
-      "sha256": "9de56607ed61c68bd165f28465042c4410cb9de18180127dd77b54d7ef772c42"
+      "sha256": "695e436c380ea42a0b1cad3bde72ffb5d7c92bc1d551abb3047d683da96888de"
     }
   ]
 }
